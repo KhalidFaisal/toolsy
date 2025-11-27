@@ -1,0 +1,1511 @@
+[
+  {
+    "id": "word-counter",
+    "slug": "word-counter",
+    "name": "Word Counter",
+    "description": "Count words, characters, sentences, and lines in your text. Get reading time estimates.",
+    "category": "Text Tools",
+    "icon": "FileText"
+  },
+  {
+    "id": "base64-encoder",
+    "slug": "base64-encoder",
+    "name": "Base64 Encoder/Decoder",
+    "description": "Encode or decode text to and from Base64 format instantly.",
+    "category": "Developer Tools",
+    "icon": "Code2"
+  },
+  {
+    "id": "qr-generator",
+    "slug": "qr-generator",
+    "name": "QR Code Generator",
+    "description": "Generate QR codes from text, URLs, or any data. Download as PNG.",
+    "category": "QR Tools",
+    "icon": "QrCode"
+  },
+  {
+    "id": "timestamp-converter",
+    "slug": "timestamp-converter",
+    "name": "Timestamp Converter",
+    "description": "Convert between Unix timestamps and human-readable dates in multiple formats.",
+    "category": "Developer Tools",
+    "icon": "Clock"
+  },
+  {
+    "id": "image-compressor",
+    "slug": "image-compressor",
+    "name": "Image Compressor",
+    "description": "Compress images to reduce file size while maintaining quality. Supports JPG, PNG, WebP.",
+    "category": "Image Tools",
+    "icon": "Image"
+  },
+  {
+    "id": "json-formatter",
+    "slug": "json-formatter",
+    "name": "JSON Formatter",
+    "description": "Format, validate, and minify JSON data. Essential for developers.",
+    "category": "Developer Tools",
+    "icon": "Braces"
+  },
+  {
+    "id": "uuid-generator",
+    "slug": "uuid-generator",
+    "name": "UUID Generator",
+    "description": "Generate random UUIDs (v4) instantly. Create single or bulk UUIDs.",
+    "category": "Developer Tools",
+    "icon": "Fingerprint"
+  },
+  {
+    "id": "password-generator",
+    "slug": "password-generator",
+    "name": "Password Generator",
+    "description": "Create strong, secure passwords with custom length and character settings.",
+    "category": "Security Tools",
+    "icon": "ShieldCheck"
+  },
+  {
+    "id": "case-converter",
+    "slug": "case-converter",
+    "name": "Case Converter",
+    "description": "Convert text between Uppercase, Lowercase, Title Case, camelCase, and more.",
+    "category": "Text Tools",
+    "icon": "Type"
+  },
+  {
+    "id": "lorem-ipsum",
+    "slug": "lorem-ipsum",
+    "name": "Lorem Ipsum Generator",
+    "description": "Generate placeholder text for your designs. Paragraphs, sentences, or words.",
+    "category": "Text Tools",
+    "icon": "AlignLeft"
+  },
+  {
+    "id": "url-encoder",
+    "slug": "url-encoder",
+    "name": "URL Encoder/Decoder",
+    "description": "Encode or decode URLs to handle special characters safely.",
+    "category": "Developer Tools",
+    "icon": "Link"
+  },
+  {
+    "id": "length-converter",
+    "slug": "length-converter",
+    "name": "Length Converter",
+    "description": "Convert between meters, feet, inches, miles, and more.",
+    "category": "Unit Converters",
+    "icon": "Ruler",
+    "type": "unit-converter",
+    "config": {
+      "type": "Length",
+      "baseline": "meter",
+      "units": {
+        "meter": 1,
+        "kilometer": 1000,
+        "centimeter": 0.01,
+        "millimeter": 0.001,
+        "mile": 1609.34,
+        "yard": 0.9144,
+        "foot": 0.3048,
+        "inch": 0.0254
+      }
+    }
+  },
+  {
+    "id": "weight-converter",
+    "slug": "weight-converter",
+    "name": "Weight Converter",
+    "description": "Convert between kilograms, pounds, ounces, grams, and more.",
+    "category": "Unit Converters",
+    "icon": "Scale",
+    "type": "unit-converter",
+    "config": {
+      "type": "Weight",
+      "baseline": "kilogram",
+      "units": {
+        "kilogram": 1,
+        "gram": 0.001,
+        "milligram": 0.000001,
+        "pound": 0.453592,
+        "ounce": 0.0283495,
+        "ton": 1000
+      }
+    }
+  },
+  {
+    "id": "volume-converter",
+    "slug": "volume-converter",
+    "name": "Volume Converter",
+    "description": "Convert liters, gallons, cups, pints, and milliliters.",
+    "category": "Unit Converters",
+    "icon": "Beaker",
+    "type": "unit-converter",
+    "config": {
+      "type": "Volume",
+      "baseline": "liter",
+      "units": {
+        "liter": 1,
+        "milliliter": 0.001,
+        "gallon": 3.78541,
+        "quart": 0.946353,
+        "pint": 0.473176,
+        "cup": 0.236588,
+        "fluid-ounce": 0.0295735
+      }
+    }
+  },
+  {
+    "id": "area-converter",
+    "slug": "area-converter",
+    "name": "Area Converter",
+    "description": "Convert square meters, acres, hectares, and square feet.",
+    "category": "Unit Converters",
+    "icon": "Square",
+    "type": "unit-converter",
+    "config": {
+      "type": "Area",
+      "baseline": "square-meter",
+      "units": {
+        "square-meter": 1,
+        "square-kilometer": 1000000,
+        "hectare": 10000,
+        "acre": 4046.86,
+        "square-mile": 2589988,
+        "square-yard": 0.836127,
+        "square-foot": 0.092903,
+        "square-inch": 0.00064516
+      }
+    }
+  },
+  {
+    "id": "speed-converter",
+    "slug": "speed-converter",
+    "name": "Speed Converter",
+    "description": "Convert km/h, mph, knots, and meters per second.",
+    "category": "Unit Converters",
+    "icon": "Gauge",
+    "type": "unit-converter",
+    "config": {
+      "type": "Speed",
+      "baseline": "meter-per-second",
+      "units": {
+        "meter-per-second": 1,
+        "kilometer-per-hour": 0.277778,
+        "mile-per-hour": 0.44704,
+        "knot": 0.514444,
+        "foot-per-second": 0.3048
+      }
+    }
+  },
+  {
+    "id": "time-converter",
+    "slug": "time-converter",
+    "name": "Time Converter",
+    "description": "Convert seconds, minutes, hours, days, weeks, and years.",
+    "category": "Unit Converters",
+    "icon": "Clock",
+    "type": "unit-converter",
+    "config": {
+      "type": "Time",
+      "baseline": "second",
+      "units": {
+        "second": 1,
+        "minute": 60,
+        "hour": 3600,
+        "day": 86400,
+        "week": 604800,
+        "month": 2628000,
+        "year": 31536000
+      }
+    }
+  },
+  {
+    "id": "digital-storage-converter",
+    "slug": "digital-storage-converter",
+    "name": "Digital Storage Converter",
+    "description": "Convert bytes, KB, MB, GB, TB, and PB.",
+    "category": "Unit Converters",
+    "icon": "HardDrive",
+    "type": "unit-converter",
+    "config": {
+      "type": "Storage",
+      "baseline": "byte",
+      "units": {
+        "byte": 1,
+        "kilobyte": 1024,
+        "megabyte": 1048576,
+        "gigabyte": 1073741824,
+        "terabyte": 1099511627776,
+        "petabyte": 1125899906842624
+      }
+    }
+  },
+  {
+    "id": "energy-converter",
+    "slug": "energy-converter",
+    "name": "Energy Converter",
+    "description": "Convert Joules, calories, kWh, and electronvolts.",
+    "category": "Unit Converters",
+    "icon": "Zap",
+    "type": "unit-converter",
+    "config": {
+      "type": "Energy",
+      "baseline": "joule",
+      "units": {
+        "joule": 1,
+        "kilojoule": 1000,
+        "calorie": 4.184,
+        "kilocalorie": 4184,
+        "watt-hour": 3600,
+        "kilowatt-hour": 3600000,
+        "electronvolt": 1.60218e-19
+      }
+    }
+  },
+  {
+    "id": "pressure-converter",
+    "slug": "pressure-converter",
+    "name": "Pressure Converter",
+    "description": "Convert Pascal, Bar, PSI, and Atmosphere.",
+    "category": "Unit Converters",
+    "icon": "GaugeCircle",
+    "type": "unit-converter",
+    "config": {
+      "type": "Pressure",
+      "baseline": "pascal",
+      "units": {
+        "pascal": 1,
+        "bar": 100000,
+        "psi": 6894.76,
+        "atmosphere": 101325,
+        "torr": 133.322
+      }
+    }
+  },
+  {
+    "id": "power-converter",
+    "slug": "power-converter",
+    "name": "Power Converter",
+    "description": "Convert Watts, Kilowatts, Horsepower, and BTUs.",
+    "category": "Unit Converters",
+    "icon": "Plug",
+    "type": "unit-converter",
+    "config": {
+      "type": "Power",
+      "baseline": "watt",
+      "units": {
+        "watt": 1,
+        "kilowatt": 1000,
+        "horsepower": 745.7,
+        "btu-per-hour": 0.293071
+      }
+    }
+  },
+  {
+    "id": "angle-converter",
+    "slug": "angle-converter",
+    "name": "Angle Converter",
+    "description": "Convert Degrees, Radians, Gradians, and Turns.",
+    "category": "Unit Converters",
+    "icon": "RotateCw",
+    "type": "unit-converter",
+    "config": {
+      "type": "Angle",
+      "baseline": "degree",
+      "units": {
+        "degree": 1,
+        "radian": 57.2958,
+        "gradian": 0.9,
+        "turn": 360
+      }
+    }
+  },
+  {
+    "id": "data-transfer-converter",
+    "slug": "data-transfer-converter",
+    "name": "Data Transfer Converter",
+    "description": "Convert Mbps, Gbps, MB/s, and KB/s.",
+    "category": "Unit Converters",
+    "icon": "ArrowRightLeft",
+    "type": "unit-converter",
+    "config": {
+      "type": "Data Transfer",
+      "baseline": "bit-per-second",
+      "units": {
+        "bit-per-second": 1,
+        "kilobit-per-second": 1000,
+        "megabit-per-second": 1000000,
+        "gigabit-per-second": 1000000000,
+        "byte-per-second": 8,
+        "kilobyte-per-second": 8000,
+        "megabyte-per-second": 8000000
+      }
+    }
+  },
+  {
+    "id": "force-converter",
+    "slug": "force-converter",
+    "name": "Force Converter",
+    "description": "Convert Newton, Dyne, Pound-force, and Kilogram-force.",
+    "category": "Unit Converters",
+    "icon": "Hammer",
+    "type": "unit-converter",
+    "config": {
+      "type": "Force",
+      "baseline": "newton",
+      "units": {
+        "newton": 1,
+        "dyne": 0.00001,
+        "pound-force": 4.44822,
+        "kilogram-force": 9.80665
+      }
+    }
+  },
+  {
+    "id": "density-converter",
+    "slug": "density-converter",
+    "name": "Density Converter",
+    "description": "Convert kg/m³, g/cm³, lb/ft³, and lb/in³.",
+    "category": "Unit Converters",
+    "icon": "Box",
+    "type": "unit-converter",
+    "config": {
+      "type": "Density",
+      "baseline": "kg-per-cubic-meter",
+      "units": {
+        "kg-per-cubic-meter": 1,
+        "gram-per-cubic-centimeter": 1000,
+        "pound-per-cubic-foot": 16.0185,
+        "pound-per-cubic-inch": 27679.9
+      }
+    }
+  },
+  {
+    "id": "torque-converter",
+    "slug": "torque-converter",
+    "name": "Torque Converter",
+    "description": "Convert Newton-meter, Foot-pound, and Inch-pound.",
+    "category": "Unit Converters",
+    "icon": "RefreshCcw",
+    "type": "unit-converter",
+    "config": {
+      "type": "Torque",
+      "baseline": "newton-meter",
+      "units": {
+        "newton-meter": 1,
+        "foot-pound": 1.35582,
+        "inch-pound": 0.112985,
+        "kilogram-meter": 9.80665
+      }
+    }
+  },
+  {
+    "id": "flow-rate-converter",
+    "slug": "flow-rate-converter",
+    "name": "Flow Rate Converter",
+    "description": "Convert m³/s, L/min, ft³/s, and gal/min.",
+    "category": "Unit Converters",
+    "icon": "Waves",
+    "type": "unit-converter",
+    "config": {
+      "type": "Flow Rate",
+      "baseline": "cubic-meter-per-second",
+      "units": {
+        "cubic-meter-per-second": 1,
+        "liter-per-minute": 0.0000166667,
+        "cubic-foot-per-second": 0.0283168,
+        "gallon-per-minute": 0.0000630902
+      }
+    }
+  },
+  {
+    "id": "frequency-converter",
+    "slug": "frequency-converter",
+    "name": "Frequency Converter",
+    "description": "Convert Hertz, Kilohertz, Megahertz, and RPM.",
+    "category": "Unit Converters",
+    "icon": "Activity",
+    "type": "unit-converter",
+    "config": {
+      "type": "Frequency",
+      "baseline": "hertz",
+      "units": {
+        "hertz": 1,
+        "kilohertz": 1000,
+        "megahertz": 1000000,
+        "gigahertz": 1000000000,
+        "rpm": 0.0166667
+      }
+    }
+  },
+  {
+    "id": "illuminance-converter",
+    "slug": "illuminance-converter",
+    "name": "Illuminance Converter",
+    "description": "Convert Lux, Foot-candle, and Phot.",
+    "category": "Unit Converters",
+    "icon": "Sun",
+    "type": "unit-converter",
+    "config": {
+      "type": "Illuminance",
+      "baseline": "lux",
+      "units": {
+        "lux": 1,
+        "foot-candle": 10.7639,
+        "phot": 10000
+      }
+    }
+  },
+  {
+    "id": "fuel-economy-converter",
+    "slug": "fuel-economy-converter",
+    "name": "Fuel Economy Converter",
+    "description": "Convert MPG (US), MPG (UK), km/L, and L/100km.",
+    "category": "Unit Converters",
+    "icon": "Fuel",
+    "type": "unit-converter",
+    "config": {
+      "type": "Fuel Economy",
+      "baseline": "km-per-liter",
+      "units": {
+        "km-per-liter": 1,
+        "mpg-us": 0.425144,
+        "mpg-uk": 0.354006
+      }
+    }
+  },
+  {
+    "id": "radiation-converter",
+    "slug": "radiation-converter",
+    "name": "Radiation Converter",
+    "description": "Convert Gray, Sievert, Rad, and Rem.",
+    "category": "Unit Converters",
+    "icon": "Radiation",
+    "type": "unit-converter",
+    "config": {
+      "type": "Radiation",
+      "baseline": "gray",
+      "units": {
+        "gray": 1,
+        "sievert": 1,
+        "rad": 0.01,
+        "rem": 0.01
+      }
+    }
+  },
+  {
+    "id": "text-reverser",
+    "slug": "text-reverser",
+    "name": "Text Reverser",
+    "description": "Reverse text instantly. 'Hello' becomes 'olleH'.",
+    "category": "Text Tools",
+    "icon": "ArrowLeftRight",
+    "type": "text-transformer",
+    "config": {
+      "transform": "reverse"
+    }
+  },
+  {
+    "id": "upside-down-text",
+    "slug": "upside-down-text",
+    "name": "Upside Down Text",
+    "description": "Flip your text upside down for fun.",
+    "category": "Text Tools",
+    "icon": "ArrowDownUp",
+    "type": "text-transformer",
+    "config": {
+      "transform": "upside-down"
+    }
+  },
+  {
+    "id": "morse-code",
+    "slug": "morse-code",
+    "name": "Morse Code Translator",
+    "description": "Convert text to Morse code and back.",
+    "category": "Text Tools",
+    "icon": "Binary",
+    "type": "text-transformer",
+    "config": {
+      "transform": "morse"
+    }
+  },
+  {
+    "id": "binary-text",
+    "slug": "binary-text",
+    "name": "Text to Binary",
+    "description": "Convert text to binary (010101) representation.",
+    "category": "Text Tools",
+    "icon": "Binary",
+    "type": "text-transformer",
+    "config": {
+      "transform": "binary"
+    }
+  },
+  {
+    "id": "hex-text",
+    "slug": "hex-text",
+    "name": "Text to Hex",
+    "description": "Convert text to hexadecimal representation.",
+    "category": "Text Tools",
+    "icon": "Hash",
+    "type": "text-transformer",
+    "config": {
+      "transform": "hex"
+    }
+  },
+  {
+    "id": "ascii-text",
+    "slug": "ascii-text",
+    "name": "Text to ASCII",
+    "description": "Convert text to ASCII codes.",
+    "category": "Text Tools",
+    "icon": "Code",
+    "type": "text-transformer",
+    "config": {
+      "transform": "ascii"
+    }
+  },
+  {
+    "id": "slugify-text",
+    "slug": "slugify-text",
+    "name": "Slugify Text",
+    "description": "Convert text to URL-friendly slugs.",
+    "category": "Text Tools",
+    "icon": "Link",
+    "type": "text-transformer",
+    "config": {
+      "transform": "slugify"
+    }
+  },
+  {
+    "id": "snake-case",
+    "slug": "snake-case",
+    "name": "Snake Case Converter",
+    "description": "Convert text to snake_case.",
+    "category": "Text Tools",
+    "icon": "Type",
+    "type": "text-transformer",
+    "config": {
+      "transform": "snake"
+    }
+  },
+  {
+    "id": "kebab-case",
+    "slug": "kebab-case",
+    "name": "Kebab Case Converter",
+    "description": "Convert text to kebab-case.",
+    "category": "Text Tools",
+    "icon": "Type",
+    "type": "text-transformer",
+    "config": {
+      "transform": "kebab"
+    }
+  },
+  {
+    "id": "camel-case",
+    "slug": "camel-case",
+    "name": "Camel Case Converter",
+    "description": "Convert text to camelCase.",
+    "category": "Text Tools",
+    "icon": "Type",
+    "type": "text-transformer",
+    "config": {
+      "transform": "camel"
+    }
+  },
+  {
+    "id": "pascal-case",
+    "slug": "pascal-case",
+    "name": "Pascal Case Converter",
+    "description": "Convert text to PascalCase.",
+    "category": "Text Tools",
+    "icon": "Type",
+    "type": "text-transformer",
+    "config": {
+      "transform": "pascal"
+    }
+  },
+  {
+    "id": "title-case",
+    "slug": "title-case",
+    "name": "Title Case Converter",
+    "description": "Convert text to Title Case.",
+    "category": "Text Tools",
+    "icon": "Type",
+    "type": "text-transformer",
+    "config": {
+      "transform": "title"
+    }
+  },
+  {
+    "id": "constant-case",
+    "slug": "constant-case",
+    "name": "Constant Case Converter",
+    "description": "Convert text to CONSTANT_CASE.",
+    "category": "Text Tools",
+    "icon": "Type",
+    "type": "text-transformer",
+    "config": {
+      "transform": "constant"
+    }
+  },
+  {
+    "id": "dot-case",
+    "slug": "dot-case",
+    "name": "Dot Case Converter",
+    "description": "Convert text to dot.case.",
+    "category": "Text Tools",
+    "icon": "Type",
+    "type": "text-transformer",
+    "config": {
+      "transform": "dot"
+    }
+  },
+  {
+    "id": "path-case",
+    "slug": "path-case",
+    "name": "Path Case Converter",
+    "description": "Convert text to path/case.",
+    "category": "Text Tools",
+    "icon": "Type",
+    "type": "text-transformer",
+    "config": {
+      "transform": "path"
+    }
+  },
+  {
+    "id": "sentence-case",
+    "slug": "sentence-case",
+    "name": "Sentence Case Converter",
+    "description": "Convert text to Sentence case.",
+    "category": "Text Tools",
+    "icon": "Type",
+    "type": "text-transformer",
+    "config": {
+      "transform": "sentence"
+    }
+  },
+  {
+    "id": "rot13",
+    "slug": "rot13",
+    "name": "ROT13 Cipher",
+    "description": "Encrypt/Decrypt text using ROT13.",
+    "category": "Text Tools",
+    "icon": "Lock",
+    "type": "text-transformer",
+    "config": {
+      "transform": "rot13"
+    }
+  },
+  {
+    "id": "remove-spaces",
+    "slug": "remove-spaces",
+    "name": "Remove Spaces",
+    "description": "Remove all spaces from text.",
+    "category": "Text Tools",
+    "icon": "Minimize",
+    "type": "text-transformer",
+    "config": {
+      "transform": "remove-spaces"
+    }
+  },
+  {
+    "id": "remove-lines",
+    "slug": "remove-lines",
+    "name": "Remove Line Breaks",
+    "description": "Remove all line breaks from text.",
+    "category": "Text Tools",
+    "icon": "Minimize",
+    "type": "text-transformer",
+    "config": {
+      "transform": "remove-lines"
+    }
+  },
+  {
+    "id": "zalgo-text",
+    "slug": "zalgo-text",
+    "name": "Zalgo Text Generator",
+    "description": "Generate chaotic Zalgo text.",
+    "category": "Text Tools",
+    "icon": "Ghost",
+    "type": "text-transformer",
+    "config": {
+      "transform": "zalgo"
+    }
+  },
+  {
+    "id": "bmi-calculator",
+    "slug": "bmi-calculator",
+    "name": "BMI Calculator",
+    "description": "Calculate Body Mass Index from height and weight.",
+    "category": "Math & Calculators",
+    "icon": "Calculator",
+    "type": "calculator",
+    "config": {
+      "type": "BMI Calculator",
+      "calculate": "bmi",
+      "fields": [
+        {
+          "name": "weight",
+          "label": "Weight (kg)"
+        },
+        {
+          "name": "height",
+          "label": "Height (cm)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "percentage-calculator",
+    "slug": "percentage-calculator",
+    "name": "Percentage Calculator",
+    "description": "Calculate percentages quickly.",
+    "category": "Math & Calculators",
+    "icon": "Percent",
+    "type": "calculator",
+    "config": {
+      "type": "Percentage Calculator",
+      "calculate": "percentage",
+      "fields": [
+        {
+          "name": "value",
+          "label": "Value"
+        },
+        {
+          "name": "total",
+          "label": "Total"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tip-calculator",
+    "slug": "tip-calculator",
+    "name": "Tip Calculator",
+    "description": "Calculate tips and split bills easily.",
+    "category": "Math & Calculators",
+    "icon": "DollarSign",
+    "type": "calculator",
+    "config": {
+      "type": "Tip Calculator",
+      "calculate": "tip",
+      "fields": [
+        {
+          "name": "amount",
+          "label": "Bill Amount ($)"
+        },
+        {
+          "name": "percentage",
+          "label": "Tip (%)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "discount-calculator",
+    "slug": "discount-calculator",
+    "name": "Discount Calculator",
+    "description": "Calculate discounted prices.",
+    "category": "Math & Calculators",
+    "icon": "Tag",
+    "type": "calculator",
+    "config": {
+      "type": "Discount Calculator",
+      "calculate": "discount",
+      "fields": [
+        {
+          "name": "price",
+          "label": "Original Price ($)"
+        },
+        {
+          "name": "discount",
+          "label": "Discount (%)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "vat-calculator",
+    "slug": "vat-calculator",
+    "name": "VAT Calculator",
+    "description": "Calculate VAT/Sales Tax.",
+    "category": "Math & Calculators",
+    "icon": "Receipt",
+    "type": "calculator",
+    "config": {
+      "type": "VAT Calculator",
+      "calculate": "vat",
+      "fields": [
+        {
+          "name": "amount",
+          "label": "Amount ($)"
+        },
+        {
+          "name": "rate",
+          "label": "VAT Rate (%)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "loan-calculator",
+    "slug": "loan-calculator",
+    "name": "Loan Calculator",
+    "description": "Calculate monthly loan payments.",
+    "category": "Math & Calculators",
+    "icon": "Banknote",
+    "type": "calculator",
+    "config": {
+      "type": "Loan Calculator",
+      "calculate": "loan",
+      "fields": [
+        {
+          "name": "principal",
+          "label": "Loan Amount ($)"
+        },
+        {
+          "name": "rate",
+          "label": "Annual Rate (%)"
+        },
+        {
+          "name": "months",
+          "label": "Months"
+        }
+      ]
+    }
+  },
+  {
+    "id": "compound-interest",
+    "slug": "compound-interest",
+    "name": "Compound Interest Calculator",
+    "description": "Calculate compound interest.",
+    "category": "Math & Calculators",
+    "icon": "TrendingUp",
+    "type": "calculator",
+    "config": {
+      "type": "Compound Interest",
+      "calculate": "compound",
+      "fields": [
+        {
+          "name": "principal",
+          "label": "Principal ($)"
+        },
+        {
+          "name": "rate",
+          "label": "Annual Rate (%)"
+        },
+        {
+          "name": "years",
+          "label": "Years"
+        }
+      ]
+    }
+  },
+  {
+    "id": "age-calculator",
+    "slug": "age-calculator",
+    "name": "Age Calculator",
+    "description": "Calculate age from birthdate.",
+    "category": "Math & Calculators",
+    "icon": "Calendar",
+    "type": "calculator",
+    "config": {
+      "type": "Age Calculator",
+      "calculate": "age",
+      "fields": [
+        {
+          "name": "birthdate",
+          "label": "Birthdate",
+          "type": "date"
+        }
+      ]
+    }
+  },
+  {
+    "id": "grade-calculator",
+    "slug": "grade-calculator",
+    "name": "Grade Calculator",
+    "description": "Calculate grades and percentages.",
+    "category": "Math & Calculators",
+    "icon": "GraduationCap",
+    "type": "calculator",
+    "config": {
+      "type": "Grade Calculator",
+      "calculate": "grade",
+      "fields": [
+        {
+          "name": "obtained",
+          "label": "Marks Obtained"
+        },
+        {
+          "name": "total",
+          "label": "Total Marks"
+        }
+      ]
+    }
+  },
+  {
+    "id": "speed-calculator",
+    "slug": "speed-calculator",
+    "name": "Speed Calculator",
+    "description": "Calculate speed from distance and time.",
+    "category": "Math & Calculators",
+    "icon": "Zap",
+    "type": "calculator",
+    "config": {
+      "type": "Speed Calculator",
+      "calculate": "speed",
+      "fields": [
+        {
+          "name": "distance",
+          "label": "Distance"
+        },
+        {
+          "name": "time",
+          "label": "Time"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fuel-cost",
+    "slug": "fuel-cost",
+    "name": "Fuel Cost Calculator",
+    "description": "Calculate fuel costs for trips.",
+    "category": "Math & Calculators",
+    "icon": "Fuel",
+    "type": "calculator",
+    "config": {
+      "type": "Fuel Cost",
+      "calculate": "fuel",
+      "fields": [
+        {
+          "name": "distance",
+          "label": "Distance (km)"
+        },
+        {
+          "name": "efficiency",
+          "label": "Fuel Efficiency (km/L)"
+        },
+        {
+          "name": "price",
+          "label": "Price per Liter ($)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "random-number",
+    "slug": "random-number",
+    "name": "Random Number Generator",
+    "description": "Generate random numbers.",
+    "category": "Math & Calculators",
+    "icon": "Shuffle",
+    "type": "calculator",
+    "config": {
+      "type": "Random Number",
+      "calculate": "random",
+      "fields": [
+        {
+          "name": "min",
+          "label": "Minimum"
+        },
+        {
+          "name": "max",
+          "label": "Maximum"
+        }
+      ]
+    }
+  },
+  {
+    "id": "factorial",
+    "slug": "factorial",
+    "name": "Factorial Calculator",
+    "description": "Calculate factorials.",
+    "category": "Math & Calculators",
+    "icon": "Hash",
+    "type": "calculator",
+    "config": {
+      "type": "Factorial",
+      "calculate": "factorial",
+      "fields": [
+        {
+          "name": "number",
+          "label": "Number"
+        }
+      ]
+    }
+  },
+  {
+    "id": "square-root",
+    "slug": "square-root",
+    "name": "Square Root Calculator",
+    "description": "Calculate square roots.",
+    "category": "Math & Calculators",
+    "icon": "SquareRoot",
+    "type": "calculator",
+    "config": {
+      "type": "Square Root",
+      "calculate": "sqrt",
+      "fields": [
+        {
+          "name": "number",
+          "label": "Number"
+        }
+      ]
+    }
+  },
+  {
+    "id": "power-calculator",
+    "slug": "power-calculator",
+    "name": "Power Calculator",
+    "description": "Calculate powers and exponents.",
+    "category": "Math & Calculators",
+    "icon": "Superscript",
+    "type": "calculator",
+    "config": {
+      "type": "Power",
+      "calculate": "power",
+      "fields": [
+        {
+          "name": "base",
+          "label": "Base"
+        },
+        {
+          "name": "exponent",
+          "label": "Exponent"
+        }
+      ]
+    }
+  },
+  {
+    "id": "color-picker",
+    "slug": "color-picker",
+    "name": "Color Picker",
+    "description": "Pick colors and get HEX, RGB, HSL codes.",
+    "category": "Color Tools",
+    "icon": "Pipette",
+    "type": "color",
+    "config": {
+      "mode": "picker"
+    }
+  },
+  {
+    "id": "color-converter",
+    "slug": "color-converter",
+    "name": "Color Converter",
+    "description": "Convert between HEX, RGB, and HSL formats.",
+    "category": "Color Tools",
+    "icon": "Palette",
+    "type": "color",
+    "config": {
+      "mode": "converter"
+    }
+  },
+  {
+    "id": "gradient-generator",
+    "slug": "gradient-generator",
+    "name": "Gradient Generator",
+    "description": "Create CSS gradients visually.",
+    "category": "Color Tools",
+    "icon": "Rainbow",
+    "type": "color",
+    "config": {
+      "mode": "picker"
+    }
+  },
+  {
+    "id": "random-color",
+    "slug": "random-color",
+    "name": "Random Color Generator",
+    "description": "Generate random colors for designs.",
+    "category": "Color Tools",
+    "icon": "Shuffle",
+    "type": "color",
+    "config": {
+      "mode": "picker"
+    }
+  },
+  {
+    "id": "color-shades",
+    "slug": "color-shades",
+    "name": "Color Shades Generator",
+    "description": "Generate shades and tints of colors.",
+    "category": "Color Tools",
+    "icon": "Droplet",
+    "type": "color",
+    "config": {
+      "mode": "picker"
+    }
+  },
+  {
+    "id": "contrast-checker",
+    "slug": "contrast-checker",
+    "name": "Contrast Checker",
+    "description": "Check color contrast for accessibility.",
+    "category": "Color Tools",
+    "icon": "Eye",
+    "type": "color",
+    "config": {
+      "mode": "converter"
+    }
+  },
+  {
+    "id": "color-palette",
+    "slug": "color-palette",
+    "name": "Color Palette Generator",
+    "description": "Generate color palettes.",
+    "category": "Color Tools",
+    "icon": "Paintbrush",
+    "type": "color",
+    "config": {
+      "mode": "picker"
+    }
+  },
+  {
+    "id": "css-colors",
+    "slug": "css-colors",
+    "name": "CSS Color Names",
+    "description": "Browse all CSS color names.",
+    "category": "Color Tools",
+    "icon": "Code",
+    "type": "color",
+    "config": {
+      "mode": "converter"
+    }
+  },
+  {
+    "id": "color-blindness",
+    "slug": "color-blindness",
+    "name": "Color Blindness Simulator",
+    "description": "Simulate color blindness.",
+    "category": "Color Tools",
+    "icon": "Glasses",
+    "type": "color",
+    "config": {
+      "mode": "converter"
+    }
+  },
+  {
+    "id": "image-color-picker",
+    "slug": "image-color-picker",
+    "name": "Image Color Picker",
+    "description": "Extract colors from images.",
+    "category": "Color Tools",
+    "icon": "Image",
+    "type": "color",
+    "config": {
+      "mode": "picker"
+    }
+  },
+  {
+    "id": "html-formatter",
+    "slug": "html-formatter",
+    "name": "HTML Formatter",
+    "description": "Format and beautify HTML code.",
+    "category": "Code Formatters",
+    "icon": "FileCode",
+    "type": "formatter",
+    "config": {
+      "language": "html"
+    }
+  },
+  {
+    "id": "css-formatter",
+    "slug": "css-formatter",
+    "name": "CSS Formatter",
+    "description": "Format and beautify CSS code.",
+    "category": "Code Formatters",
+    "icon": "Palette",
+    "type": "formatter",
+    "config": {
+      "language": "css"
+    }
+  },
+  {
+    "id": "javascript-formatter",
+    "slug": "javascript-formatter",
+    "name": "JavaScript Formatter",
+    "description": "Format and beautify JavaScript code.",
+    "category": "Code Formatters",
+    "icon": "Code",
+    "type": "formatter",
+    "config": {
+      "language": "javascript"
+    }
+  },
+  {
+    "id": "sql-formatter",
+    "slug": "sql-formatter",
+    "name": "SQL Formatter",
+    "description": "Format SQL queries.",
+    "category": "Code Formatters",
+    "icon": "Database",
+    "type": "formatter",
+    "config": {
+      "language": "sql"
+    }
+  },
+  {
+    "id": "xml-formatter",
+    "slug": "xml-formatter",
+    "name": "XML Formatter",
+    "description": "Format and validate XML.",
+    "category": "Code Formatters",
+    "icon": "FileX",
+    "type": "formatter",
+    "config": {
+      "language": "xml"
+    }
+  },
+  {
+    "id": "markdown-preview",
+    "slug": "markdown-preview",
+    "name": "Markdown Preview",
+    "description": "Preview Markdown in real-time.",
+    "category": "Code Formatters",
+    "icon": "FileText",
+    "type": "formatter",
+    "config": {
+      "language": "markdown"
+    }
+  },
+  {
+    "id": "yaml-formatter",
+    "slug": "yaml-formatter",
+    "name": "YAML Formatter",
+    "description": "Format and validate YAML.",
+    "category": "Code Formatters",
+    "icon": "FileCode2",
+    "type": "formatter",
+    "config": {
+      "language": "yaml"
+    }
+  },
+  {
+    "id": "html-minifier",
+    "slug": "html-minifier",
+    "name": "HTML Minifier",
+    "description": "Minify HTML code.",
+    "category": "Code Formatters",
+    "icon": "Minimize",
+    "type": "formatter",
+    "config": {
+      "language": "html"
+    }
+  },
+  {
+    "id": "css-minifier",
+    "slug": "css-minifier",
+    "name": "CSS Minifier",
+    "description": "Minify CSS code.",
+    "category": "Code Formatters",
+    "icon": "Minimize2",
+    "type": "formatter",
+    "config": {
+      "language": "css"
+    }
+  },
+  {
+    "id": "js-minifier",
+    "slug": "js-minifier",
+    "name": "JavaScript Minifier",
+    "description": "Minify JavaScript code.",
+    "category": "Code Formatters",
+    "icon": "Code2",
+    "type": "formatter",
+    "config": {
+      "language": "javascript"
+    }
+  },
+  {
+    "id": "md5-generator",
+    "slug": "md5-generator",
+    "name": "MD5 Hash Generator",
+    "description": "Generate MD5 hashes from text.",
+    "category": "Hash & Crypto",
+    "icon": "Hash",
+    "type": "hash",
+    "config": {
+      "algorithm": "md5"
+    }
+  },
+  {
+    "id": "sha1-generator",
+    "slug": "sha1-generator",
+    "name": "SHA-1 Hash Generator",
+    "description": "Generate SHA-1 hashes from text.",
+    "category": "Hash & Crypto",
+    "icon": "Key",
+    "type": "hash",
+    "config": {
+      "algorithm": "sha1"
+    }
+  },
+  {
+    "id": "sha256-generator",
+    "slug": "sha256-generator",
+    "name": "SHA-256 Hash Generator",
+    "description": "Generate SHA-256 hashes from text.",
+    "category": "Hash & Crypto",
+    "icon": "Shield",
+    "type": "hash",
+    "config": {
+      "algorithm": "sha256"
+    }
+  },
+  {
+    "id": "bcrypt-generator",
+    "slug": "bcrypt-generator",
+    "name": "Bcrypt Generator",
+    "description": "Generate Bcrypt hashes.",
+    "category": "Hash & Crypto",
+    "icon": "Lock",
+    "type": "hash",
+    "config": {
+      "algorithm": "sha256"
+    }
+  },
+  {
+    "id": "random-string",
+    "slug": "random-string",
+    "name": "Random String Generator",
+    "description": "Generate random strings.",
+    "category": "Miscellaneous",
+    "icon": "Shuffle",
+    "type": "text-transformer",
+    "config": {
+      "transform": "reverse"
+    }
+  },
+  {
+    "id": "stopwatch",
+    "slug": "stopwatch",
+    "name": "Stopwatch",
+    "description": "Simple online stopwatch.",
+    "category": "Miscellaneous",
+    "icon": "Timer",
+    "type": "calculator",
+    "config": {
+      "type": "Stopwatch",
+      "calculate": "time",
+      "fields": []
+    }
+  },
+  {
+    "id": "countdown",
+    "slug": "countdown",
+    "name": "Countdown Timer",
+    "description": "Set a countdown timer.",
+    "category": "Miscellaneous",
+    "icon": "Clock",
+    "type": "calculator",
+    "config": {
+      "type": "Countdown",
+      "calculate": "time",
+      "fields": []
+    }
+  },
+  {
+    "id": "timezone-converter",
+    "slug": "timezone-converter",
+    "name": "Timezone Converter",
+    "description": "Convert between timezones.",
+    "category": "Miscellaneous",
+    "icon": "Globe",
+    "type": "calculator",
+    "config": {
+      "type": "Timezone",
+      "calculate": "time",
+      "fields": []
+    }
+  },
+  {
+    "id": "dice-roller",
+    "slug": "dice-roller",
+    "name": "Dice Roller",
+    "description": "Roll virtual dice.",
+    "category": "Miscellaneous",
+    "icon": "Dice1",
+    "type": "calculator",
+    "config": {
+      "type": "Dice",
+      "calculate": "random",
+      "fields": [
+        {
+          "name": "sides",
+          "label": "Sides"
+        }
+      ]
+    }
+  },
+  {
+    "id": "coin-flip",
+    "slug": "coin-flip",
+    "name": "Coin Flip",
+    "description": "Flip a virtual coin.",
+    "category": "Miscellaneous",
+    "icon": "Circle",
+    "type": "calculator",
+    "config": {
+      "type": "Coin Flip",
+      "calculate": "random",
+      "fields": []
+    }
+  },
+  {
+    "id": "metronome",
+    "slug": "metronome",
+    "name": "Metronome",
+    "description": "Online metronome for musicians.",
+    "category": "Miscellaneous",
+    "icon": "Music",
+    "type": "calculator",
+    "config": {
+      "type": "Metronome",
+      "calculate": "time",
+      "fields": [
+        {
+          "name": "bpm",
+          "label": "BPM"
+        }
+      ]
+    }
+  },
+  {
+    "id": "json-validator",
+    "slug": "json-validator",
+    "name": "JSON Validator",
+    "description": "Validate JSON syntax.",
+    "category": "Miscellaneous",
+    "icon": "CheckCircle",
+    "type": "formatter",
+    "config": {
+      "language": "json"
+    }
+  },
+  {
+    "id": "regex-tester",
+    "slug": "regex-tester",
+    "name": "Regex Tester",
+    "description": "Test regular expressions.",
+    "category": "Miscellaneous",
+    "icon": "SearchCheck",
+    "type": "formatter",
+    "config": {
+      "language": "regex"
+    }
+  },
+  {
+    "id": "diff-checker",
+    "slug": "diff-checker",
+    "name": "Text Diff Checker",
+    "description": "Compare two texts and see differences.",
+    "category": "Miscellaneous",
+    "icon": "Diff",
+    "type": "formatter",
+    "config": {
+      "language": "diff"
+    }
+  }
+]
